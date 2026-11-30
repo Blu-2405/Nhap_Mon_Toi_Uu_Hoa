@@ -1,7 +1,0 @@
-xgboost
-optuna
-scikit-learn>=1.2
-pandas
-numpy
-matplotlib
-scipy
